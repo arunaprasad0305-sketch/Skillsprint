@@ -1,181 +1,357 @@
+<!-- =========================
+FILE: index.html
+========================= -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Aruna Portfolio</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aruna Prasad | Portfolio</title>
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family: Arial, sans-serif;
-    }
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    body{
-      background:#f4f7fb;
-      color:#333;
-      line-height:1.6;
-    }
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    header{
-      background:linear-gradient(135deg,#4f46e5,#7c3aed);
-      color:white;
-      padding:60px 20px;
-      text-align:center;
-    }
-
-    header h1{
-      font-size:3rem;
-      margin-bottom:10px;
-    }
-
-    header p{
-      font-size:1.2rem;
-      opacity:0.9;
-    }
-
-    nav{
-      background:white;
-      padding:15px;
-      text-align:center;
-      box-shadow:0 2px 5px rgba(0,0,0,0.1);
-      position:sticky;
-      top:0;
-    }
-
-    nav a{
-      margin:0 15px;
-      text-decoration:none;
-      color:#4f46e5;
-      font-weight:bold;
-    }
-
-    section{
-      padding:60px 20px;
-      max-width:1000px;
-      margin:auto;
-    }
-
-    .card-container{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-      margin-top:30px;
-    }
-
-    .card{
-      background:white;
-      padding:25px;
-      border-radius:15px;
-      box-shadow:0 5px 15px rgba(0,0,0,0.08);
-      transition:0.3s;
-    }
-
-    .card:hover{
-      transform:translateY(-5px);
-    }
-
-    .btn{
-      display:inline-block;
-      margin-top:20px;
-      padding:12px 24px;
-      background:#4f46e5;
-      color:white;
-      border-radius:8px;
-      text-decoration:none;
-    }
-
-    footer{
-      background:#111827;
-      color:white;
-      text-align:center;
-      padding:20px;
-      margin-top:40px;
-    }
-  </style>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header>
-    <h1>Aruna Prasad</h1>
-    <p>BCA Student | Python | SQL | Data Analytics</p>
-    <a href="#projects" class="btn">View Projects</a>
-  </header>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Aruna Prasad</h2>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      Hello! I am Aruna Prasad, a BCA 3rd year student passionate about
-      web development, Python programming, SQL, and data analytics.
-      I enjoy creating beautiful websites and learning new technologies.
-    </p>
-  </section>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span>Aruna Prasad</span></h1>
+            <h3>BCA 3rd Year Student</h3>
+            <p>Aspiring Data Analyst & Programmer</p>
 
-  <section id="skills">
-    <h2>Skills</h2>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+    </section>
 
-    <div class="card-container">
-      <div class="card">
-        <h3>Python</h3>
-        <p>Data analysis, scripting, and automation projects.</p>
-      </div>
+    <!-- About -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
 
-      <div class="card">
-        <h3>SQL</h3>
-        <p>Database management and query optimization.</p>
-      </div>
+        <div class="about-content">
+            <p>
+                Motivated BCA student with strong skills in Python, SQL, Excel,
+                and Data Analytics. Completed online courses from IIT Bombay
+                and currently pursuing internship exposure through IIT Palakkad.
+                Passionate about technology, analytics, and programming.
+            </p>
+        </div>
+    </section>
 
-      <div class="card">
-        <h3>HTML & CSS</h3>
-        <p>Responsive and modern website design.</p>
-      </div>
-    </div>
-  </section>
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
 
-  <section id="projects">
-    <h2>Projects</h2>
+        <div class="skill-container">
 
-    <div class="card-container">
-      <div class="card">
-        <h3>Sales Dashboard</h3>
-        <p>Interactive dashboard using Excel and Power BI.</p>
-      </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+            </div>
 
-      <div class="card">
-        <h3>Portfolio Website</h3>
-        <p>Personal responsive portfolio hosted on GitHub.</p>
-      </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQL</h3>
+            </div>
 
-      <div class="card">
-        <h3>Student Database</h3>
-        <p>SQL-based student record management system.</p>
-      </div>
-    </div>
-  </section>
+            <div class="skill-card">
+                <i class="fa-solid fa-file-excel"></i>
+                <h3>Excel</h3>
+            </div>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: aruna@example.com</p>
-    <p>LinkedIn: linkedin.com/in/arunaprasad</p>
+            <div class="skill-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Data Analytics</h3>
+            </div>
 
-    <a href="https://github.com/" class="btn">
-      Visit GitHub
-    </a>
-  </section>
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML & CSS</h3>
+            </div>
 
-  <footer>
-    <p>© 2026 Aruna Prasad | Designed with HTML & CSS</p>
-  </footer>
+            <div class="skill-card">
+                <i class="fa-solid fa-comments"></i>
+                <h3>Communication</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="edu-card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>3rd Year Student</p>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications">
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="cert-container">
+
+            <div class="cert-card">
+                <h3>IIT Bombay</h3>
+                <p>Online Courses Completed</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>IIT Palakkad</h3>
+                <p>Internship Exposure</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Sales Dashboard Analysis</h3>
+                <p>Interactive dashboard for business insights and KPIs.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>Python-based student record management project.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Data Visualization Project</h3>
+                <p>Created charts and reports using Excel and analytics tools.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-container">
+
+            <p>Email: yourmail@example.com</p>
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aruna Prasad | Portfolio Website</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html><!-- =========================
+FILE: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aruna Prasad | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Aruna Prasad</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span>Aruna Prasad</span></h1>
+            <h3>BCA 3rd Year Student</h3>
+            <p>Aspiring Data Analyst & Programmer</p>
+
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                Motivated BCA student with strong skills in Python, SQL, Excel,
+                and Data Analytics. Completed online courses from IIT Bombay
+                and currently pursuing internship exposure through IIT Palakkad.
+                Passionate about technology, analytics, and programming.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skill-container">
+
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQL</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-file-excel"></i>
+                <h3>Excel</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Data Analytics</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML & CSS</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-comments"></i>
+                <h3>Communication</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="edu-card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>3rd Year Student</p>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications">
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="cert-container">
+
+            <div class="cert-card">
+                <h3>IIT Bombay</h3>
+                <p>Online Courses Completed</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>IIT Palakkad</h3>
+                <p>Internship Exposure</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Sales Dashboard Analysis</h3>
+                <p>Interactive dashboard for business insights and KPIs.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>Python-based student record management project.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Data Visualization Project</h3>
+                <p>Created charts and reports using Excel and analytics tools.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-container">
+
+            <p>Email: yourmail@example.com</p>
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aruna Prasad | Portfolio Website</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
 
 </body>
 </html>
